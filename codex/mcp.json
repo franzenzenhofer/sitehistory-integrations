@@ -3,7 +3,10 @@
   "mcpServers": {
     "sitehistory": {
       "type": "streamable-http",
-      "url": "https://app.sitehistory.fyi/mcp"
+      "url": "https://app.sitehistory.fyi/mcp",
+      "headers": {
+        "X-MCP-Toolsets": "core"
+      }
     }
   }
 }

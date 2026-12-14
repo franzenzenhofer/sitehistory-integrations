@@ -13,6 +13,13 @@ codex plugin add sitehistory@sitehistory-integrations
 
 Codex then asks you to sign in to SiteHistory.fyi in the browser the first time a tool is used.
 
+Codex gives a server that comes with a plugin a fixed space for tool descriptions, so this plugin asks the server for the 26 tools for pages, changes, job runs, usage and setting up monitoring. For every tool, add the server itself:
+
+```
+codex mcp add sitehistory --url https://app.sitehistory.fyi/mcp
+codex mcp login sitehistory
+```
+
 ## Skills
 
 - explain-a-traffic-drop-with-changes
