@@ -1,0 +1,35 @@
+# Publishes cli/ to npm as the package sitehistory. Generated from the product repository; do not edit here.
+# Trusted publishing, no npm token secret: https://docs.npmjs.com/trusted-publishers
+# Needs on npmjs.com > sitehistory > Settings > Trusted Publisher: GitHub Actions, this repository, workflow file publish-cli.yml, action npm publish allowed.
+name: publish-cli
+
+on:
+  push:
+    tags:
+      - 'cli-v*'
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+          package-manager-cache: false
+      - name: Use the current npm (trusted publishing needs npm 11.5.1 or newer)
+        run: npm install -g npm@latest
+      - name: The tag names the version of the package
+        if: startsWith(github.ref, 'refs/tags/')
+        run: test "${GITHUB_REF_NAME}" = "cli-v$(node -p "require('./cli/package.json').version")"
+      - name: The built file starts and prints its version
+        run: node cli/dist/sitehistory.js --version
+      - name: Publish with provenance
+        working-directory: cli
+        run: npm publish --provenance --access public

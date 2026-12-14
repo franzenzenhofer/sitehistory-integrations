@@ -1,0 +1,34 @@
+{
+  "name": "sitehistory",
+  "version": "0.1.0",
+  "description": "sitehistory: the command line tool of SiteHistory.fyi. Reads and manages the job runs of your account over the REST API.",
+  "type": "module",
+  "bin": {
+    "sitehistory": "dist/sitehistory.js"
+  },
+  "files": [
+    "dist/sitehistory.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "author": "Franz Enzenhofer",
+  "homepage": "https://sitehistory.fyi",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/franzenzenhofer/sitehistory-integrations.git",
+    "directory": "cli"
+  },
+  "bugs": {
+    "url": "https://github.com/franzenzenhofer/sitehistory-integrations/issues"
+  },
+  "keywords": [
+    "sitehistory",
+    "seo",
+    "monitoring",
+    "cli"
+  ]
+}

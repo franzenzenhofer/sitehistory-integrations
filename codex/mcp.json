@@ -3,19 +3,7 @@
   "mcpServers": {
     "sitehistory": {
       "type": "streamable-http",
-      "url": "https://app.sitehistory.fyi/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "oauth",
-            "authorizationUrl": "https://app.sitehistory.fyi/app/oauth/authorize",
-            "tokenUrl": "https://app.sitehistory.fyi/oauth/token",
-            "client": {
-              "mode": "cimd"
-            }
-          }
-        }
-      }
+      "url": "https://app.sitehistory.fyi/mcp"
     }
   }
 }
