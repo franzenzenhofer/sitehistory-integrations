@@ -1286,6 +1286,28 @@ var BODY_FIELDS = {
 };
 var bodyFieldsOf = (m) => m.bodySchema === null ? [] : BODY_FIELDS[m.bodySchema] ?? [];
 var camel = (k) => k.replace(/_([a-z])/g, (_x, c) => c.toUpperCase());
+var BODY_KINDS = {
+  ...Object.fromEntries(["limit", "offset", "rowLimit", "startRow"].map((k) => [k, "number"])),
+  ...Object.fromEntries(["returnPropertyQuota", "keepEmptyRows", "returnEntityQuota", "includeAllUsers", "expandGroups"].map((k) => [k, "boolean"])),
+  ...Object.fromEntries(["dimensions", "metrics"].map((k) => [k, "list"])),
+  ...Object.fromEntries(["dateRanges", "orderBys", "comparisons", "pivots", "requests", "segments", "minuteRanges", "dimensionFilterGroups"].map((k) => [k, "objects"])),
+  metricAggregations: "strings",
+  ...Object.fromEntries(["dimensionFilter", "metricFilter", "cohortSpec", "funnel", "funnelBreakdown", "funnelNextAction"].map((k) => [k, "object"])),
+  ...Object.fromEntries([
+    "inspectionUrl",
+    "siteUrl",
+    "languageCode",
+    "startDate",
+    "endDate",
+    "type",
+    "aggregationType",
+    "dataState",
+    "currencyCode",
+    "timeZone",
+    "funnelVisualizationType",
+    "compatibilityFilter"
+  ].map((k) => [k, "string"]))
+};
 var EXTRA_ARGS = {
   gsc_compare_periods: {
     args: ["siteUrl", "period1Start", "period1End", "period2Start", "period2End", "days", "dimensions", "type", "dimensionFilterGroups", "dataState", "rowLimit", "limit", "connection"].map((name) => ({ name, aliases: [] })),

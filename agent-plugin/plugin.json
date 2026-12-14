@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sitehistory",
+  "version": "0.1.0",
+  "description": "Daily recordings of your pages for AI agents: HTML, rendered page, screenshots and network traffic, with Search Console data to explain changes.",
+  "author": {
+    "name": "SiteHistory.fyi",
+    "url": "https://www.sitehistory.fyi/"
+  },
+  "homepage": "https://www.sitehistory.fyi/",
+  "repository": "https://github.com/franzenzenhofer/sitehistory-integrations",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "page-monitoring",
+    "change-detection",
+    "screenshots",
+    "har",
+    "search-console",
+    "google-analytics",
+    "javascript-rendering"
+  ]
+}
