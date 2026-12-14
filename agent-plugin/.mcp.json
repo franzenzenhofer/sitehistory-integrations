@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "sitehistory": {
-      "type": "http",
-      "url": "https://app.sitehistory.fyi/mcp"
-    }
-  }
-}

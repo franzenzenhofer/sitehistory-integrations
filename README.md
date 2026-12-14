@@ -9,7 +9,6 @@ Daily recordings of your pages for AI agents: HTML, rendered page, screenshots a
 | Claude Code, Cowork, claude.ai | `claude/` | `claude plugin marketplace add franzenzenhofer/sitehistory-integrations` then `claude plugin install sitehistory@sitehistory-integrations` |
 | Codex CLI and ChatGPT | `codex/` | `codex plugin marketplace add franzenzenhofer/sitehistory-integrations` then `codex plugin add sitehistory@sitehistory-integrations` |
 | Antigravity | `antigravity/` | `git clone https://github.com/franzenzenhofer/sitehistory-integrations.git` then `agy plugin install ./sitehistory-integrations/antigravity` |
-| Grok Build (formerly Cursor) and other Agent Plugins clients | `agent-plugin/` | `git clone https://github.com/franzenzenhofer/sitehistory-integrations.git` then copy `agent-plugin` to `~/.cursor/plugins/local/sitehistory` |
 | Gemini CLI | `gemini-extension.json` at the root | `gemini extensions install https://github.com/franzenzenhofer/sitehistory-integrations` |
 
 The marketplace files sit where each tool looks for them: `.claude-plugin/marketplace.json` for Claude and `.agents/plugins/marketplace.json` for Codex.
