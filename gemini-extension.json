@@ -1,0 +1,11 @@
+{
+  "name": "sitehistory",
+  "version": "0.1.0",
+  "description": "Daily recordings of your pages for AI agents: HTML, rendered page, screenshots and network traffic, so an agent can see a page as it was on any past day.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "sitehistory": {
+      "httpUrl": "https://app.sitehistory.fyi/mcp"
+    }
+  }
+}

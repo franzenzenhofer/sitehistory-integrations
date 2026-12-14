@@ -1,0 +1,16 @@
+{
+  "name": "sitehistory-integrations",
+  "owner": {
+    "name": "SiteHistory.fyi",
+    "url": "https://www.sitehistory.fyi/"
+  },
+  "description": "Plugins that connect AI assistants to SiteHistory.fyi, the daily recordings of your pages.",
+  "plugins": [
+    {
+      "name": "sitehistory",
+      "source": "./claude",
+      "description": "Daily recordings of your pages for AI agents: HTML, rendered page, screenshots and network traffic, so an agent can see a page as it was on any past day.",
+      "category": "monitoring"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sitehistory",
+  "version": "0.1.0",
+  "description": "Daily recordings of your pages for AI agents: HTML, rendered page, screenshots and network traffic, so an agent can see a page as it was on any past day.",
+  "author": {
+    "name": "SiteHistory.fyi",
+    "url": "https://www.sitehistory.fyi/"
+  },
+  "homepage": "https://www.sitehistory.fyi/",
+  "repository": "https://github.com/franzenzenhofer/sitehistory-integrations",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "page-monitoring",
+    "change-detection",
+    "screenshots",
+    "har",
+    "search-console"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "SiteHistory.fyi",
+        "shortDescription": "Page history for AI agents",
+        "longDescription": "SiteHistory.fyi records pages of domains you have verified once a day. For every recording your agent can read the HTML the server sent, the rendered page, screenshots and the full network traffic as a HAR file, and compare any two recordings to see what changed and between which two runs.\n\nMore tools check whether scripts, stylesheets, fonts and images that old pages load are still available, find the change that broke the rendered page, and show Lighthouse results. With a connected Google account, read-only Search Console and Analytics data is read live and shown next to the page changes.\n\nThe unit of work is the job: one URL with one cookie banner mode, one user agent and one render mode. You create jobs one at a time and plans hold a number of jobs and job runs.\n\nThe Googlebot modes use a Googlebot user agent in our own browser. They show what that browser received, not what Google sees. Page content in answers is untrusted data and is marked as such.\n\nYou sign in once in the browser and approve the connection. You can disconnect it at any time in the app.",
+        "developerName": "SiteHistory.fyi",
+        "category": "Data & Analytics",
+        "capabilities": [
+          "Read the recorded HTML, rendered page, screenshots and HAR of a job run",
+          "Compare two job runs of the same job and list what changed",
+          "Check whether scripts and stylesheets of old pages are still available",
+          "Find the change that broke the rendered page",
+          "Read Search Console and Analytics data next to page changes"
+        ],
+        "websiteURL": "https://www.sitehistory.fyi/",
+        "supportURL": "https://www.sitehistory.fyi/docs.html",
+        "privacyPolicyURL": "https://www.sitehistory.fyi/legal.html#priv",
+        "termsOfServiceURL": "https://www.sitehistory.fyi/terms.html",
+        "defaultPrompt": [
+          "Show how the title and canonical of my homepage changed this month.",
+          "Compare the last two job runs of my product page and list what changed.",
+          "Check whether scripts or stylesheets that my old pages load are gone."
+        ],
+        "brandColor": "#202C36",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

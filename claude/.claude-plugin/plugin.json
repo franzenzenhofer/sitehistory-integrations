@@ -1,0 +1,26 @@
+{
+  "name": "sitehistory",
+  "displayName": "SiteHistory.fyi",
+  "version": "0.1.0",
+  "description": "Daily recordings of your pages for AI agents: HTML, rendered page, screenshots and network traffic, so an agent can see a page as it was on any past day.",
+  "author": {
+    "name": "SiteHistory.fyi",
+    "url": "https://www.sitehistory.fyi/"
+  },
+  "homepage": "https://www.sitehistory.fyi/",
+  "repository": "https://github.com/franzenzenhofer/sitehistory-integrations",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "page-monitoring",
+    "change-detection",
+    "screenshots",
+    "har",
+    "search-console"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://www.sitehistory.fyi/docs.html",
+  "supportUrl": "https://www.sitehistory.fyi/docs.html",
+  "privacyPolicyUrl": "https://www.sitehistory.fyi/legal.html#priv",
+  "termsOfServiceUrl": "https://www.sitehistory.fyi/terms.html"
+}

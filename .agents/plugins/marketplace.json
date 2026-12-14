@@ -1,0 +1,20 @@
+{
+  "name": "sitehistory-integrations",
+  "interface": {
+    "displayName": "SiteHistory.fyi integrations"
+  },
+  "plugins": [
+    {
+      "name": "sitehistory",
+      "source": {
+        "source": "local",
+        "path": "./codex"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data & Analytics"
+    }
+  ]
+}

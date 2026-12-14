@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "sitehistory",
+  "displayName": "SiteHistory.fyi",
+  "version": "0.1.0",
+  "description": "Daily recordings of your pages for AI agents: HTML, rendered page, screenshots and network traffic, with Search Console data to explain changes.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Show how the title and canonical of my homepage changed this month.",
+    "Compare the last two job runs of my product page and list what changed.",
+    "Check whether scripts or stylesheets that my old pages load are gone."
+  ],
+  "author": {
+    "name": "SiteHistory.fyi",
+    "url": "https://www.sitehistory.fyi/"
+  },
+  "homepage": "https://www.sitehistory.fyi/",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "page-monitoring",
+    "change-detection",
+    "screenshots",
+    "har",
+    "search-console",
+    "google-analytics",
+    "javascript-rendering"
+  ]
+}
